@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Titre de la page</title>
+</head>
+<body>
+   <h1>BIENVENUE</h1>
+   <header>
+       <img src="z.jpg" alt="photo" width="200" Height="200">
+   <h3>Voyage en avion✈️</h3>
+   <h2>contacte</h2>
+   <ul>
+       <li>038 26 944 36 </li>
+   </ul> 
+   <h2>adresse email </h2>
+      
+   <ul>
+       <li>voyage en avion@55.com</li>  </ul>  
+       <li>Est ce que </li>
+ </header>        
+       <image src="lo.Jpg"alt="photo" id="image" width="100px"; height="200px">
+           
+ <p><image src="Ba.Jpg"alt="photo" id="image" width="100px"; height="200px">
+
+<image src="tu.Jpg"alt="photo" id="image" width="100px"; height="200px">
+    
+   <image src="fi.Jpg"alt="photo" id="image" width="100px"; height="200px">
+       
+<image src="Pa.Jpg"alt="photo" id="image" width="100px"; height="200px">
+
+<image src="Do.Jpg"alt="photo" id="image" width="100px"; height="200px">
+  
+  
+      
+       
+  
+</body>
+</html>
+<style>
+    h1{
+        Font-size:50px;
+        text-shadow:5px 5px 5px #40ff63; 
+        Color:blue;
+        Margin:10px;
+        Text-align:center;
+        }
+      header{
+      Background-color:#26ff00a0;
+      Color:#ffffff;
+        Background-image:url("a.jpg");
+      background-size:cover;
+                     background-position:center;
+                     background-repeat:no-repeat;
+                     background-attachment:fixed;
+                     min-height:50vh;
+             
+    border:solid 10px lime; border-radius:2em;
+    Text-align:center;
+    Font-size:20px;
+    Padding:30px;
+   } 
+    H3{
+        Font-size:80px;
+        Color:#1c15ff;
+        Margin:20px;
+        
+    }
+  Body{
+       Background-border-radius: 25px 10px / 10px 25px;
+      Background-color:black; 
+   }
+  #image{
+      Position:center;
+       Border:solid 2px red;
+       Border-raduis:2em ;
+   }
+   *{
+    Box-sizing:border-box;
+    Margin:0px;
+    Padding:0px;
+}
+Body{
+    Font-family:Arial, malvetica,sans-serif;
+    Background:#f880ff;
+    
+}
+H1{
+    Text-align:center;
+    Padding:20px ;
+    Color:blue;
+}
+#image{
+    Display:grid;
+    Grid-template-columns:repeat(4,1fr);
+    Grid-template-rows:auto;
+    Gap:10px;
+    Max-width:1000px;
+    Padding :10px;
+    Margin :0 auto;
+    
+}
+#image{
+    Width :100%;
+    Height :220px;
+    Border-raduis:12px;
+    Cursor:pointer;
+    Objet-fit:cover;
+    Objet-pisition:center;
+    Transition:all 0,3s ease;
+   border:solid 1px black; -webkit-box-shadow: -5px -5px #888; box-shadow: -5px -5px #888; 
+  border:solid 1px lime; border-radius:2em;
+   Padding:30px;}
+</style>
